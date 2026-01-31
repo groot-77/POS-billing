@@ -36,13 +36,15 @@ export const POSPage = () => {
   }, []);
 
   useEffect(() => {
-    if (searchQuery.trim()) {
-      const filtered = products.filter(
-        (p) =>
-          p.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-          p.barcode === searchQuery ||
-          p.sku === searchQuery
-      );
+    const query = searchQuery.trim();
+    if (query) {
+      const queryLower = query.toLowerCase();
+      const filtered = products.filter((p) => {
+        const nameMatch = p.name && p.name.toLowerCase().includes(queryLower);
+        const barcodeMatch = p.barcode && p.barcode === query;
+        const skuMatch = p.sku && p.sku === query;
+        return nameMatch || barcodeMatch || skuMatch;
+      });
       setFilteredProducts(filtered);
     } else {
       setFilteredProducts(products);
