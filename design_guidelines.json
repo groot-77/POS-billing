@@ -1,0 +1,140 @@
+{
+  "identity": {
+    "persona": "E1 - The Anti-AI Designer",
+    "philosophy": "Tactical Minimalism. High contrast, zero clutter, pure speed.",
+    "archetype": "The Performance Pro (Dark) / Swiss High-Contrast (Light)"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Barlow Condensed, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "installation": "import '@fontsource/barlow-condensed/600.css'; import '@fontsource/barlow-condensed/700.css'; import '@fontsource/inter/400.css'; import '@fontsource/inter/500.css'; import '@fontsource/jetbrains-mono/400.css';",
+    "rules": {
+      "headings": "Uppercase, tracking-tight, font-bold. Use for prices, totals, and section titles.",
+      "body": "High legibility, standard tracking. Use for lists and forms.",
+      "numbers": "Tabular nums (tnum) for all prices and quantities to align vertically."
+    }
+  },
+  "colors": {
+    "light": {
+      "background": "#ffffff",
+      "foreground": "#09090b",
+      "card": "#f4f4f5",
+      "card_foreground": "#09090b",
+      "popover": "#ffffff",
+      "popover_foreground": "#09090b",
+      "primary": "#16a34a",
+      "primary_foreground": "#ffffff",
+      "secondary": "#f4f4f5",
+      "secondary_foreground": "#18181b",
+      "muted": "#f4f4f5",
+      "muted_foreground": "#71717a",
+      "accent": "#f4f4f5",
+      "accent_foreground": "#18181b",
+      "destructive": "#ef4444",
+      "destructive_foreground": "#ffffff",
+      "border": "#e4e4e7",
+      "input": "#e4e4e7",
+      "ring": "#16a34a"
+    },
+    "dark": {
+      "background": "#09090b",
+      "foreground": "#fafafa",
+      "card": "#18181b",
+      "card_foreground": "#fafafa",
+      "popover": "#09090b",
+      "popover_foreground": "#fafafa",
+      "primary": "#22c55e",
+      "primary_foreground": "#09090b",
+      "secondary": "#27272a",
+      "secondary_foreground": "#fafafa",
+      "muted": "#27272a",
+      "muted_foreground": "#a1a1aa",
+      "accent": "#27272a",
+      "accent_foreground": "#fafafa",
+      "destructive": "#7f1d1d",
+      "destructive_foreground": "#fafafa",
+      "border": "#27272a",
+      "input": "#27272a",
+      "ring": "#22c55e"
+    },
+    "semantic": {
+      "success": "#22c55e",
+      "warning": "#eab308",
+      "error": "#ef4444",
+      "info": "#3b82f6"
+    }
+  },
+  "layout": {
+    "spacing": {
+      "container_padding": "p-4 md:p-6 lg:p-8",
+      "section_gap": "gap-6",
+      "item_gap": "gap-3"
+    },
+    "grid_systems": {
+      "pos_layout": "grid grid-cols-12 h-screen overflow-hidden",
+      "pos_left_panel": "col-span-12 lg:col-span-8 p-4 overflow-y-auto",
+      "pos_right_panel": "col-span-12 lg:col-span-4 border-l bg-card p-4 flex flex-col h-full",
+      "dashboard_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4"
+    },
+    "border_radius": {
+      "default": "rounded-md",
+      "button": "rounded-md",
+      "card": "rounded-lg"
+    }
+  },
+  "components": {
+    "buttons": {
+      "default": "h-12 px-6 font-semibold tracking-wide uppercase text-sm transition-all active:scale-95",
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg shadow-primary/20",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80",
+      "destructive": "bg-destructive text-destructive-foreground hover:bg-destructive/90",
+      "ghost": "hover:bg-accent hover:text-accent-foreground"
+    },
+    "cards": {
+      "default": "bg-card text-card-foreground border shadow-sm",
+      "interactive": "hover:border-primary/50 transition-colors cursor-pointer"
+    },
+    "inputs": {
+      "default": "h-12 bg-background border-input focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-0"
+    },
+    "tables": {
+      "header": "bg-muted/50 font-bold uppercase text-xs tracking-wider text-muted-foreground",
+      "row": "hover:bg-muted/50 transition-colors border-b border-border/50"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-background/80 border-b border-border/50 sticky top-0 z-50",
+    "gradients": "No gradients. Flat, solid colors for maximum contrast and readability.",
+    "shadows": "shadow-sm for cards, shadow-lg for floating elements (modals, dropdowns).",
+    "animations": "Duration-200 ease-out. No bounce. Crisp transitions."
+  },
+  "images": {
+    "login_bg": "https://images.unsplash.com/photo-1766934587214-86e21b3ae093?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "pos_counter": "https://images.unsplash.com/photo-1764795849833-6e9d6e399a77?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "empty_state": "https://images.unsplash.com/photo-1765568691251-07bdb8bcd935?crop=entropy&cs=srgb&fm=jpg&q=85"
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Stroke width 2px. Size 20px or 24px."
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Run `npm install @fontsource/barlow-condensed @fontsource/inter @fontsource/jetbrains-mono`.",
+    "2. SETUP THEME: Update `tailwind.config.js` with the colors defined in this JSON. Ensure `darkMode: 'class'` is set.",
+    "3. CREATE LAYOUTS: Build the `POSLayout` (split screen) and `DashboardLayout` (sidebar + content).",
+    "4. BUILD COMPONENTS: Customize Shadcn components (Button, Input, Card) to match the 'Performance Pro' style (h-12 height, uppercase text).",
+    "5. IMPLEMENT PAGES: Start with Login, then Dashboard, then POS Interface.",
+    "6. DATA-TESTID: Add `data-testid` to ALL interactive elements (buttons, inputs, rows).",
+    "7. NO GRADIENTS: Stick to flat colors. This is a tool, not a toy.",
+    "8. KEYBOARD FIRST: Ensure all inputs can be navigated via Tab and Enter."
+  ],
+  "universal_guidelines": [
+    "Do not use 'Inter' for headings. Use 'Barlow Condensed'.",
+    "Do not use gradients.",
+    "Ensure high contrast (WCAG AA) at all times.",
+    "Use 'sonner' for toasts.",
+    "Use 'lucide-react' for icons."
+  ]
+}
